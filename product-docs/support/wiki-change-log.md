@@ -13,6 +13,9 @@ icon: galactic-republic
 
 ## Revision History
 
+* **Jan 1 changes #750 -**
+  * Created BossCraft Prison Wiki \[whitelisted]
+  * Prison -> Set up categories, sub pages
 * **Dec 12 changes #749 -**
   * SMP Earth -> About Earth > Top Crate History, updated crate history
   * Posted to /Discord #updates&#x20;
